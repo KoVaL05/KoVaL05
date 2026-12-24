@@ -1,52 +1,37 @@
-<h1 align="center">Hi there, I'm Łukasz 👋</h1>
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/hero-dark-still.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-light-still.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.webp">
+  <img src="assets/hero-light.webp" width="100%" alt="KoVaL. Software that ships. An isometric forge: a hammer strikes a glowing K block on an anvil and finished blocks cool down on a conveyor belt.">
+</picture>
 
-<p align="center">
-  <a href="https://github.com/KoVaL05">
-    <img src="https://img.shields.io/github/followers/KoVaL05?label=Follow&style=social" alt="github followers">
-  </a>
-  <a href="https://x.com/KoVVaL____">
-    <img src="https://img.shields.io/twitter/follow/KoVVaL____?style=social" alt="Twitter Follow">
-  </a>
-</p>
+I'm Łukasz. KoVaL reads like *kowal*, Polish for blacksmith, and that is how I treat code: it gets forged, not assembled. I'm a software developer. I design, build and deploy software, from the first idea to production. AI models handle the repetitive work, so my time goes into architecture, review and the decisions that determine whether a product holds up.
 
----
+## 01 / How I work
 
-### 🧑‍💻 About Me
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/crew-dark-still.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/crew-light-still.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/crew-dark.webp">
+  <img src="assets/crew-light.webp" width="100%" alt="Three clay figures in a forge: one works the bellows, the blacksmith strikes the anvil, the third carries a finished block to the crate.">
+</picture>
 
-- 🌱 I’m currently learning **new programming languages and frameworks**
-- 👯 I’m always open to help on **exciting projects**
-- 💬 Ask me about **Python, JavaScript, Flutter, Java, C++, and more!**
-- 📫 How to reach me: [lukasz.kowalski1105@gmail.com](mailto:lukasz.kowalski1105@gmail.com)
-- ⚡ Fun fact: **I love coding while listening to rock music!**
+I hold the hammer. Models work the bellows and carry.
 
----
+- **Models write fast.** Drafts, tests, migrations and the code every project repeats. Tireless, and sometimes wrong.
+- **I decide.** I choose the architecture, read every change and reject what does not pass review. Responsibility never transfers to the model.
 
-### 🛠️ Tech Stack
+## 02 / Tools
 
-#### Programming Languages
-![Python](https://img.shields.io/badge/-Python-05122A?style=flat&logo=python)&nbsp;
-![JavaScript](https://img.shields.io/badge/-JavaScript-05122A?style=flat&logo=javascript)&nbsp;
-![Flutter](https://img.shields.io/badge/-Flutter-05122A?style=flat&logo=flutter)&nbsp;
-![Java](https://img.shields.io/badge/-Java-05122A?style=flat&logo=java&logoColor=white)&nbsp;
-![C++](https://img.shields.io/badge/-C++-05122A?style=flat&logo=cplusplus&logoColor=00599C)&nbsp;
-![HTML](https://img.shields.io/badge/-HTML-05122A?style=flat&logo=cplusplus&logoColor=00599C)&nbsp;
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/tools-dark-mobile.webp">
+  <source media="(max-width: 600px)" srcset="assets/tools-light-mobile.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.webp">
+  <img src="assets/tools-light.webp" width="100%" alt="Languages: TypeScript, JavaScript, Python, Dart, Java, C++. Apps: Flutter, React, Next.js, Tauri. Infrastructure: AWS, Terraform, Docker, GitHub Actions. Models: Claude, ChatGPT, Gemini.">
+</picture>
 
-#### Tools & Technologies
-![Git](https://img.shields.io/badge/-Git-05122A?style=flat&logo=git)&nbsp;
-![GitHub](https://img.shields.io/badge/-GitHub-05122A?style=flat&logo=github)&nbsp;
-![VS Code](https://img.shields.io/badge/-VS%20Code-05122A?style=flat&logo=visual-studio-code&logoColor=007ACC)&nbsp;
-![Android Studio](https://img.shields.io/badge/-Android%20Studio-05122A?style=flat&logo=android-studio&logoColor=3DDC84)&nbsp;
+## 03 / Contact
 
----
+Want to talk about code, tools or working with AI? Write to me.
 
-### 📈 GitHub Stats
-
-<p align="center">
-  <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KoVaL05&exclude_repo=your-repo-1&hide=Jupyter%20Notebook&show_icons=true&hide_border=true&layout=compact&langs_count=8"/>
-</p>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=KoVaL05&style=flat-square&color=blue" alt=""/>
-</p>
+[lukasz.kowalski1105@gmail.com](mailto:lukasz.kowalski1105@gmail.com) &nbsp;/&nbsp; [X](https://x.com/KoVVaL____)
